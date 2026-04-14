@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-7e9d163eab23c53c103f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rmf_traffic_ros2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "changed_participant_schedule_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-changed_participant_schedule_node-0470682f72bc1ad939f4.json",
+					"name" : "changed_participant_schedule_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "delayed_query_broadcast_monitor_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-delayed_query_broadcast_monitor_node-12239f508ef260341cd1.json",
+					"name" : "delayed_query_broadcast_monitor_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "missing_participant_schedule_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-missing_participant_schedule_node-a313e77579835e4dc878.json",
+					"name" : "missing_participant_schedule_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "missing_query_monitor_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-missing_query_monitor_node-2c7b1f7e42cc5d5cbc99.json",
+					"name" : "missing_query_monitor_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "missing_query_schedule_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-missing_query_schedule_node-115a2147c433dff1cdb4.json",
+					"name" : "missing_query_schedule_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mock_repetitive_delay_participant::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mock_repetitive_delay_participant-fd352ef794e2b3169047.json",
+					"name" : "mock_repetitive_delay_participant",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "participant_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-participant_node-beaf3729fdeaba6fb79d.json",
+					"name" : "participant_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmf_traffic_blockade::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmf_traffic_blockade-d7b1c2d3016087971554.json",
+					"name" : "rmf_traffic_blockade",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmf_traffic_ros2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmf_traffic_ros2-1849484c9fbf46f7c5f2.json",
+					"name" : "rmf_traffic_ros2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmf_traffic_ros2_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmf_traffic_ros2_uninstall-20931f2e4f51fa792a13.json",
+					"name" : "rmf_traffic_ros2_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmf_traffic_schedule::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmf_traffic_schedule-a2b22b0f0e3976fc1e77.json",
+					"name" : "rmf_traffic_schedule",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmf_traffic_schedule_monitor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmf_traffic_schedule_monitor-bd553632c37345f40b0f.json",
+					"name" : "rmf_traffic_schedule_monitor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_rmf_traffic_ros2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_rmf_traffic_ros2-b8a0fc7d2a57095cef31.json",
+					"name" : "test_rmf_traffic_ros2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-30e35e1641aa85931f94.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "update_participant::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-update_participant-d66e769c3351d5d6ca3c.json",
+					"name" : "update_participant",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "wrong_query_schedule_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-wrong_query_schedule_node-36820899d022848b686c.json",
+					"name" : "wrong_query_schedule_node",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_traffic_ros2",
+		"source" : "/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_traffic_ros2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

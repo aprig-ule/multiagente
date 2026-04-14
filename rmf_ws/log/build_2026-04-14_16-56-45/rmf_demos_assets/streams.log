@@ -1,0 +1,125 @@
+[0.062s] Invoking command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_demos/rmf_demos_assets -DCMAKE_INSTALL_PREFIX=/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets
+[1.158s] -- The C compiler identification is GNU 13.3.0
+[1.158s] -- The CXX compiler identification is GNU 13.3.0
+[1.158s] -- Detecting C compiler ABI info
+[1.158s] -- Detecting C compiler ABI info - done
+[1.158s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.158s] -- Detecting C compile features
+[1.159s] -- Detecting C compile features - done
+[1.159s] -- Detecting CXX compiler ABI info
+[1.159s] -- Detecting CXX compiler ABI info - done
+[1.159s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.159s] -- Detecting CXX compile features
+[1.159s] -- Detecting CXX compile features - done
+[1.159s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.245s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.736s] -- Configuring done (1.7s)
+[1.744s] -- Generating done (0.0s)
+[1.749s] -- Build files have been written to: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets
+[1.767s] Invoked command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_demos/rmf_demos_assets -DCMAKE_INSTALL_PREFIX=/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets
+[1.768s] Invoking command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets -- -j8 -l8
+[1.861s] Invoked command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets -- -j8 -l8
+[1.902s] Invoking command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets
+[1.949s] -- Install configuration: ""
+[1.949s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/environment/rmf_demos_assets.dsv
+[1.949s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models
+[1.951s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TeleportIngestor
+[1.951s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TeleportIngestor/model.sdf
+[1.972s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TeleportIngestor/model.config
+[1.973s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TeleportDispenser
+[1.973s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TeleportDispenser/model.sdf
+[1.973s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TeleportDispenser/model.config
+[1.973s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot
+[1.975s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/model.sdf
+[2.012s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/model.config
+[2.035s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/meshes
+[2.035s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/meshes/WheelMain.obj
+[2.063s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/meshes/body.obj
+[2.063s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/meshes/WheelMain.mtl
+[2.063s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/meshes/WheelSide.mtl
+[2.063s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/meshes/WheelSide.obj
+[2.064s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/meshes/DeliveryRobot_Diffuse.png
+[2.079s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/DeliveryRobot/meshes/body.mtl
+[2.084s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot
+[2.085s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot/model.sdf
+[2.085s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot/model.config
+[2.085s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot/meshes
+[2.085s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot/meshes/caster_wheel.dae
+[2.094s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot/meshes/sensors
+[2.094s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot/meshes/sensors/raspi_camera.dae
+[2.095s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot/meshes/sensors/sonar_hc-sr04.dae
+[2.109s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot/meshes/tinyRobot_body.dae
+[2.111s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/TinyRobot/meshes/front_wheel.dae
+[2.116s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE
+[2.116s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/model.sdf
+[2.117s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/model.config
+[2.117s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/meshes
+[2.118s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/meshes/CleanerBotE_Diffuse.png
+[2.203s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/meshes/CleanerBotE_Col.mtl
+[2.212s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/meshes/CleanerBotE_Wheel.obj
+[2.214s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/meshes/CleanerBotE.obj
+[2.220s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/meshes/CleanerBotE_Col.obj
+[2.221s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/meshes/CleanerBotE.mtl
+[2.224s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotE/meshes/CleanerBotE_Wheel.mtl
+[2.226s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot
+[2.228s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/model.sdf
+[2.229s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/model.config
+[2.229s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/meshes
+[2.230s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/meshes/HospitalRobot.obj
+[2.292s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/meshes/FatWheel.mtl
+[2.299s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/meshes/FatWheel.obj
+[2.300s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/meshes/HospitalRobot.mtl
+[2.301s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/meshes/HospitalRobot_Diffuse.png
+[2.305s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/meshes/SmallWheel.mtl
+[2.311s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/meshes/SmallWheel.obj
+[2.315s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/thumbnails
+[2.315s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/thumbnails/5.png
+[2.319s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/thumbnails/3.png
+[2.320s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/thumbnails/4.png
+[2.321s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/thumbnails/1.png
+[2.324s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/HospitalRobot/thumbnails/2.png
+[2.324s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy
+[2.325s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/model.sdf
+[2.327s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/model-1_3.sdf
+[2.358s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/model.config
+[2.399s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/meshes
+[2.399s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/meshes/polaris.dae
+[2.435s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/materials
+[2.435s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/materials/textures
+[2.435s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/materials/textures/FNR_switch_R.png
+[2.448s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/materials/textures/Ranger_Diffuse.png
+[2.483s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/materials/textures/FNR_switch_F.png
+[2.497s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/materials/textures/Ranger_Spec.png
+[2.509s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/materials/scripts
+[2.509s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/materials/scripts/polaris.material
+[2.534s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/Caddy/model-1_4.sdf
+[2.534s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA
+[2.540s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/model.sdf
+[2.541s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/model.config
+[2.542s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/meshes
+[2.544s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/meshes/CleanerBotA_WheelBack.mtl
+[2.544s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/meshes/CleanerBotA.mtl
+[2.545s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/meshes/CleanerBotA_WheelBack.obj
+[2.546s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/meshes/CleanerBotA.obj
+[2.574s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/meshes/CleanerBotA_WheelFront.obj
+[2.581s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/meshes/CleanerBotA_Diffuse.png
+[2.585s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/CleanerBotA/meshes/CleanerBotA_WheelFront.mtl
+[2.586s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/RobotPlaceholder
+[2.586s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/RobotPlaceholder/model.sdf
+[2.587s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/models/RobotPlaceholder/model.config
+[2.588s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/ament_index/resource_index/package_run_dependencies/rmf_demos_assets
+[2.588s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/ament_index/resource_index/parent_prefix_path/rmf_demos_assets
+[2.590s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/environment/ament_prefix_path.sh
+[2.590s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/environment/ament_prefix_path.dsv
+[2.591s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/environment/path.sh
+[2.591s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/environment/path.dsv
+[2.594s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/local_setup.bash
+[2.594s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/local_setup.sh
+[2.596s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/local_setup.zsh
+[2.596s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/local_setup.dsv
+[2.598s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/package.dsv
+[2.598s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/ament_index/resource_index/packages/rmf_demos_assets
+[2.598s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/cmake/rmf_demos_assetsConfig.cmake
+[2.608s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/cmake/rmf_demos_assetsConfig-version.cmake
+[2.620s] -- Installing: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_demos_assets/share/rmf_demos_assets/package.xml
+[2.632s] Invoked command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_demos_assets

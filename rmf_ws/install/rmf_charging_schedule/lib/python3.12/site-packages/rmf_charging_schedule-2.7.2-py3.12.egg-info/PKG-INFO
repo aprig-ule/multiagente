@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: rmf-charging-schedule
+Version: 2.7.2
+Summary: A node that manages a fixed schedule for robot charger usage
+Maintainer: Grey
+Maintainer-email: mxgrey@intrinsic.ai
+License: Apache License 2.0

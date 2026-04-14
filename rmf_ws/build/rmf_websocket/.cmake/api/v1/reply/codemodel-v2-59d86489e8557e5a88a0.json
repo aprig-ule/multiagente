@@ -1,0 +1,124 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c1ec6c666901bdc93eb6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rmf_websocket",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "example_client::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-example_client-8165fced31ed5479ce8d.json",
+					"name" : "example_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmf_websocket::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmf_websocket-25564ffd85c13318cde4.json",
+					"name" : "rmf_websocket",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rmf_websocket_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rmf_websocket_uninstall-18d49dfe399db6ef1b10.json",
+					"name" : "rmf_websocket_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_client::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_client-197dedda7b1320bd963f.json",
+					"name" : "test_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_client_no_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_client_no_server-84003137327415292227.json",
+					"name" : "test_client_no_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_client_with_update_cb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_client_with_update_cb-4f6fb00ec87a0bdc6a28.json",
+					"name" : "test_client_with_update_cb",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_ring_buffer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_ring_buffer-732bed4ad36d3519d5a8.json",
+					"name" : "test_ring_buffer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e490811dd5ccbecf8511.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_websocket",
+		"source" : "/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

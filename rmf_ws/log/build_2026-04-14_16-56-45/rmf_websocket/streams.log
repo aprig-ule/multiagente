@@ -1,0 +1,60 @@
+[0.061s] Invoking command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_websocket': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket -DCMAKE_INSTALL_PREFIX=/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_websocket
+[1.156s] -- The C compiler identification is GNU 13.3.0
+[1.157s] -- The CXX compiler identification is GNU 13.3.0
+[1.157s] -- Detecting C compiler ABI info
+[1.157s] -- Detecting C compiler ABI info - done
+[1.157s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.157s] -- Detecting C compile features
+[1.157s] -- Detecting C compile features - done
+[1.160s] -- Detecting CXX compiler ABI info
+[1.162s] -- Detecting CXX compiler ABI info - done
+[1.162s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.162s] -- Detecting CXX compile features
+[1.162s] -- Detecting CXX compile features - done
+[1.162s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.285s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.590s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.705s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.756s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.969s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.082s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.782s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.814s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[4.018s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[4.062s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[4.119s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.387s] -- Found nlohmann_json: /usr/share/cmake/nlohmann_json/nlohmann_jsonConfig.cmake (found version "3.11.3") 
+[4.403s] -- Found nlohmann_json_schema_validator_vendor: 0.4.1 (/opt/ros/jazzy/share/nlohmann_json_schema_validator_vendor/cmake)
+[4.614s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system 
+[4.631s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.071s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.081s] -- Found Threads: TRUE  
+[5.515s] -- Found ament_cmake_catch2: 1.4.1 (/opt/ros/jazzy/share/ament_cmake_catch2/cmake)
+[6.027s] -- Configuring done (5.8s)
+[6.863s] -- Generating done (0.8s)
+[6.905s] -- Build files have been written to: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_websocket
+[6.945s] Invoked command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_websocket' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket -DCMAKE_INSTALL_PREFIX=/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_websocket
+[6.946s] Invoking command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_websocket': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_websocket -- -j8 -l8
+[7.199s] [  7%] [32mBuilding CXX object CMakeFiles/test_ring_buffer.dir/src/rmf_websocket/utils/RingBuffer_TEST.cpp.o[0m
+[7.212s] [ 14%] [32mBuilding CXX object CMakeFiles/rmf_websocket.dir/src/rmf_websocket/client/ClientWebSocketEndpoint.cpp.o[0m
+[7.218s] [ 21%] [32mBuilding CXX object CMakeFiles/rmf_websocket.dir/src/rmf_websocket/BroadcastServer.cpp.o[0m
+[7.218s] [ 28%] [32mBuilding CXX object CMakeFiles/rmf_websocket.dir/src/rmf_websocket/BroadcastClient.cpp.o[0m
+[73.579s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket/src/rmf_websocket/BroadcastClient.cpp:[m[K In constructor ‘[01m[Krmf_websocket::BroadcastClient::Implementation::[01;32m[KImplementation[m[K(const std::string&, const std::shared_ptr<rclcpp::Node>&, rmf_websocket::BroadcastClient::ProvideJsonUpdates)[m[K’:
+[73.591s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket/src/rmf_websocket/BroadcastClient.cpp:223:22:[m[K [01;35m[Kwarning: [m[K‘[01m[Krmf_websocket::BroadcastClient::Implementation::_get_json_updates_cb[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[73.592s]   223 |   ProvideJsonUpdates [01;35m[K_get_json_updates_cb[m[K;
+[73.592s]       |                      [01;35m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[73.592s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket/src/rmf_websocket/BroadcastClient.cpp:222:30:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Krmf_websocket::RingBuffer<nlohmann::json_abi_v3_11_3::basic_json<> > rmf_websocket::BroadcastClient::Implementation::_queue[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[73.592s]   222 |   RingBuffer<nlohmann::json> [01;35m[K_queue[m[K;
+[73.592s]       |                              [01;35m[K^~~~~~[m[K
+[73.592s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket/src/rmf_websocket/BroadcastClient.cpp:37:3:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[73.593s]    37 |   [01;35m[KImplementation[m[K(
+[73.593s]       |   [01;35m[K^~~~~~~~~~~~~~[m[K
+[73.593s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket/src/rmf_websocket/BroadcastClient.cpp:222:30:[m[K [01;35m[Kwarning: [m[K‘[01m[Krmf_websocket::BroadcastClient::Implementation::_queue[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[73.593s]   222 |   RingBuffer<nlohmann::json> [01;35m[K_queue[m[K;
+[73.593s]       |                              [01;35m[K^~~~~~[m[K
+[73.593s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket/src/rmf_websocket/BroadcastClient.cpp:220:27:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kboost::asio::io_service rmf_websocket::BroadcastClient::Implementation::_io_service[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[73.593s]   220 |   boost::asio::io_service [01;35m[K_io_service[m[K;
+[73.594s]       |                           [01;35m[K^~~~~~~~~~~[m[K
+[73.594s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_websocket/src/rmf_websocket/BroadcastClient.cpp:37:3:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[73.594s]    37 |   [01;35m[KImplementation[m[K(
+[73.594s]       |   [01;35m[K^~~~~~~~~~~~~~[m[K

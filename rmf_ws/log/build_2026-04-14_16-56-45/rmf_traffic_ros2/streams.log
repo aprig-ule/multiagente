@@ -1,0 +1,70 @@
+[0.073s] Invoking command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_traffic_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_traffic_ros2 -DCMAKE_INSTALL_PREFIX=/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_traffic_ros2
+[1.181s] -- The C compiler identification is GNU 13.3.0
+[1.181s] -- The CXX compiler identification is GNU 13.3.0
+[1.181s] -- Detecting C compiler ABI info
+[1.181s] -- Detecting C compiler ABI info - done
+[1.181s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.182s] -- Detecting C compile features
+[1.183s] -- Detecting C compile features - done
+[1.183s] -- Detecting CXX compiler ABI info
+[1.186s] -- Detecting CXX compiler ABI info - done
+[1.187s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.187s] -- Detecting CXX compile features
+[1.187s] -- Detecting CXX compile features - done
+[1.187s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.334s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.691s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[1.707s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.903s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.774s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.777s] -- Found Threads: TRUE  
+[2.879s] -- Found rmf_traffic_msgs: 3.3.1 (/opt/ros/jazzy/share/rmf_traffic_msgs/cmake)
+[3.229s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.343s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.533s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.718s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.547s] -- Found rmf_site_map_msgs: 3.3.1 (/opt/ros/jazzy/share/rmf_site_map_msgs/cmake)
+[4.717s] -- Found rmf_building_map_msgs: 1.4.1 (/opt/ros/jazzy/share/rmf_building_map_msgs/cmake)
+[4.983s] -- Found rmf_fleet_msgs: 3.3.1 (/opt/ros/jazzy/share/rmf_fleet_msgs/cmake)
+[5.489s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[5.614s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[5.614s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[6.064s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[6.227s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[6.437s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[7.224s] -- Found nlohmann_json: /usr/share/cmake/nlohmann_json/nlohmann_jsonConfig.cmake (found version "3.11.3") 
+[7.305s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+[7.364s] -- Found LibUUID: /usr/lib/x86_64-linux-gnu/libuuid.so  
+[7.383s] -- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+[7.385s] -- Checking for module 'proj'
+[7.458s] --   Found proj, version 9.4.0
+[7.568s] -- found rmf_traffic
+[7.573s] -- rmf_traffic_LIBRARIES: 
+[7.574s] -- rmf_traffic_INCLUDE_DIRS: /usr/include/eigen3
+[8.212s] -- Configuring done (8.0s)
+[10.408s] -- Generating done (2.0s)
+[10.501s] -- Build files have been written to: /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_traffic_ros2
+[10.557s] Invoked command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_traffic_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_traffic_ros2 -DCMAKE_INSTALL_PREFIX=/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_traffic_ros2
+[10.557s] Invoking command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_traffic_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_traffic_ros2 -- -j8 -l8
+[10.971s] [  1%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/geometry/Circle.cpp.o[0m
+[10.981s] [  3%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/convert_Trajectory.cpp.o[0m
+[11.014s] [  5%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/blockade/Writer.cpp.o[0m
+[11.019s] [  7%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/convert_Route.cpp.o[0m
+[11.023s] [  9%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/convert_Graph.cpp.o[0m
+[11.024s] [ 10%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/blockade/Node.cpp.o[0m
+[11.043s] [ 14%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/convert_Time.cpp.o[0m
+[11.043s] [ 12%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/convert_Profile.cpp.o[0m
+[14.886s] [ 16%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/geometry/ConvexShape.cpp.o[0m
+[15.023s] [ 18%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/geometry/Shape.cpp.o[0m
+[15.042s] [ 20%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/schedule/MirrorManager.cpp.o[0m
+[18.314s] [ 21%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/schedule/MonitorNode.cpp.o[0m
+[18.315s] [ 23%] [32mBuilding CXX object CMakeFiles/rmf_traffic_ros2.dir/src/rmf_traffic_ros2/schedule/Negotiation.cpp.o[0m
+[73.082s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_traffic_ros2/src/rmf_traffic_ros2/schedule/Negotiation.cpp:[m[K In member function ‘[01m[Kvirtual void rmf_traffic_ros2::schedule::LambdaNegotiator::[01;32m[Krespond[m[K(const rmf_traffic::schedule::Negotiator::TableViewerPtr&, const rmf_traffic::schedule::Negotiator::ResponderPtr&)[m[K’:
+[73.083s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_traffic_ros2/src/rmf_traffic_ros2/schedule/Negotiation.cpp:1174:23:[m[K [01;35m[Kwarning: [m[Kredundant move in initialization [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wredundant-move-Wredundant-move]8;;[m[K]
+[73.083s]  1174 |     _respond([01;35m[Kstd::move(table_viewer)[m[K, std::move(responder));
+[73.083s]       |              [01;35m[K~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[73.085s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_traffic_ros2/src/rmf_traffic_ros2/schedule/Negotiation.cpp:1174:23:[m[K [01;36m[Knote: [m[Kremove ‘[01m[Kstd::move[m[K’ call
+[73.085s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_traffic_ros2/src/rmf_traffic_ros2/schedule/Negotiation.cpp:1174:48:[m[K [01;35m[Kwarning: [m[Kredundant move in initialization [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wredundant-move-Wredundant-move]8;;[m[K]
+[73.085s]  1174 |     _respond(std::move(table_viewer), [01;35m[Kstd::move(responder)[m[K);
+[73.085s]       |                                       [01;35m[K~~~~~~~~~^~~~~~~~~~~[m[K
+[73.086s] [01m[K/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_traffic_ros2/src/rmf_traffic_ros2/schedule/Negotiation.cpp:1174:48:[m[K [01;36m[Knote: [m[Kremove ‘[01m[Kstd::move[m[K’ call

@@ -1,0 +1,36 @@
+[5.251s] Invoking command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_charging_schedule': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rmf_charging_schedule build --build-base /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/build install --record /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/install.log --single-version-externally-managed install_data
+[6.515s] running egg_info
+[6.515s] creating ../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info
+[6.565s] writing ../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info/PKG-INFO
+[6.565s] writing dependency_links to ../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info/dependency_links.txt
+[6.565s] writing entry points to ../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info/entry_points.txt
+[6.565s] writing requirements to ../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info/requires.txt
+[6.566s] writing top-level names to ../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info/top_level.txt
+[6.566s] writing manifest file '../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info/SOURCES.txt'
+[6.670s] reading manifest file '../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info/SOURCES.txt'
+[6.671s] writing manifest file '../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info/SOURCES.txt'
+[6.671s] running build
+[6.671s] running build_py
+[6.671s] creating /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/build
+[6.671s] creating /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/build/lib
+[6.672s] creating /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/build/lib/rmf_charging_schedule
+[6.674s] copying rmf_charging_schedule/__init__.py -> /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/build/lib/rmf_charging_schedule
+[6.674s] copying rmf_charging_schedule/main.py -> /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/build/lib/rmf_charging_schedule
+[6.691s] running install
+[6.721s] running install_lib
+[6.857s] creating /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/lib/python3.12/site-packages/rmf_charging_schedule
+[6.857s] copying /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/build/lib/rmf_charging_schedule/__init__.py -> /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/lib/python3.12/site-packages/rmf_charging_schedule
+[6.857s] copying /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/build/lib/rmf_charging_schedule/main.py -> /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/lib/python3.12/site-packages/rmf_charging_schedule
+[6.866s] byte-compiling /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/lib/python3.12/site-packages/rmf_charging_schedule/__init__.py to __init__.cpython-312.pyc
+[6.867s] byte-compiling /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/lib/python3.12/site-packages/rmf_charging_schedule/main.py to main.cpython-312.pyc
+[6.870s] running install_data
+[6.871s] creating /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/share/ament_index
+[6.871s] creating /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/share/ament_index/resource_index
+[6.871s] creating /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/share/ament_index/resource_index/packages
+[6.871s] copying resource/rmf_charging_schedule -> /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/share/ament_index/resource_index/packages
+[6.871s] running install_egg_info
+[6.959s] Copying ../../../build/rmf_charging_schedule/rmf_charging_schedule.egg-info to /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/lib/python3.12/site-packages/rmf_charging_schedule-2.7.2-py3.12.egg-info
+[6.960s] running install_scripts
+[7.599s] Installing charging_schedule script to /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/lib/rmf_charging_schedule
+[7.614s] writing list of installed files to '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/install.log'
+[7.785s] Invoked command in '/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/src/rmf_ros2/rmf_charging_schedule' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/install/rmf_charging_schedule/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rmf_charging_schedule build --build-base /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/build install --record /home/adrian/Escritorio/Sistemas_Multiagente/rmf_ws/build/rmf_charging_schedule/install.log --single-version-externally-managed install_data

@@ -1,0 +1,104 @@
+building_name: my_world
+doors:
+  door_1:
+    endpoints:
+    - [11.310833689951126, -9.102257513599268]
+    - [13.126049893577404, -9.069855662475721]
+    map: L1
+  door_2:
+    endpoints:
+    - [16.457852740069765, -7.54768120037653]
+    - [16.43197626174193, -9.065955439655294]
+    map: L1
+  door_3:
+    endpoints:
+    - [18.147249255594765, -8.76605080604995]
+    - [18.143124019919313, -10.470823200001638]
+    map: L1
+  door_4:
+    endpoints:
+    - [18.143124019919313, -15.06431062675966]
+    - [18.128235669345184, -16.346921402542616]
+    map: L1
+  door_5:
+    endpoints:
+    - [16.502592796077163, -15.004644718035626]
+    - [16.502592796077163, -16.287255493818584]
+    map: L1
+  'null':
+    endpoints:
+    - [11.223078676491514, -7.532755347659895]
+    - [13.057495977079899, -7.54768120037653]
+    map: L1
+levels:
+  L1:
+    lanes:
+    - - 0
+      - 1
+      - {}
+    - - 1
+      - 0
+      - {}
+    - - 1
+      - 2
+      - {door_name: door_3}
+    - - 2
+      - 1
+      - {door_name: door_3}
+    - - 2
+      - 3
+      - {}
+    - - 3
+      - 2
+      - {}
+    - - 3
+      - 4
+      - {door_name: door_5}
+    - - 4
+      - 3
+      - {door_name: door_5}
+    - - 4
+      - 5
+      - {}
+    - - 5
+      - 4
+      - {}
+    - - 3
+      - 6
+      - {door_name: door_4}
+    - - 6
+      - 3
+      - {door_name: door_4}
+    - - 6
+      - 7
+      - {}
+    - - 7
+      - 6
+      - {}
+    vertices:
+    - - 19.162057231755895
+      - -12.645984967382335
+      - {is_charger: true, name: deliverybot_charger}
+    - - 20.99647453234428
+      - -9.693028764466463
+      - {name: delivery_spawn, spawn_robot_name: deliveryBot_1, spawn_robot_type: deliveryRobot}
+    - - 17.313614129870977
+      - -9.66670226042858
+      - {name: wp_pasillo2}
+    - - 17.26969912099867
+      - -15.686658681615311
+      - {name: wp_pasillo3}
+    - - 13.024794108816318
+      - -15.018783025759674
+      - {name: wp_cocina2}
+    - - 15.580640124756203
+      - -13.14765112765977
+      - {is_holding_point: true, is_parking_spot: false, name: despensa, pickup_dispenser: coke_dispenser}
+    - - 21.686626460847357
+      - -15.674170468161446
+      - {name: wp_comedor}
+    - - 19.008748473199105
+      - -18.40387641675037
+      - {dropoff_ingestor: coke_ingestor, is_holding_point: true, is_parking_spot: false,
+        name: wp_comedor_2}
+lifts: {}
